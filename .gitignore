@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+.env
+node_modules/
+dist/
+.sites-runtime/
+.vinext/
+.wrangler/
+frontend/node_modules/
+frontend/dist/

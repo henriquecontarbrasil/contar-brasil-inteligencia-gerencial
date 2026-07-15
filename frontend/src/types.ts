@@ -1,0 +1,1 @@
+export type ImportRecord={id:number;company:string;document:string|null;competence:string;version:number;filename:string;active:boolean;status:'validated'|'error'|'consolidated';revenue:string|null;result:string|null;warnings:string[];errors:string[];account_count:number;created_at:string};
