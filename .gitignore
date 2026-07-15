@@ -1,5 +1,7 @@
 __pycache__/
+.venv/
 *.py[cod]
+*.tsbuildinfo
 .pytest_cache/
 *.db
 .env
